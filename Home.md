@@ -4,4 +4,4 @@ Welcome to the kaatopaikka wiki!
 
 | otus | nimi | paino | korkeus |
 |:---:|:---:|:---:|:---:|
-|koira|mur|100kg|10cm|
+|koira|dummy|100kg|10cm|
